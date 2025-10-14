@@ -1,0 +1,22 @@
+{
+    "name": "sterzik/tokenizer",
+    "description": "Library for creating an universal tokenizer",
+    "license": "MIT",
+    "homepage": "https://github.com/marek-sterzik/tokenizer",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Marek Sterzik",
+            "email": "marek.sterzik@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+
+    "autoload" : {
+        "psr-4": {
+            "Sterzik\\Tokenizer\\": "src"
+        }
+    }
+}
